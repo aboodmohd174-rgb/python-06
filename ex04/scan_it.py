@@ -2,7 +2,7 @@
 import sys
 
 
-def main() -> None:
+def main():
     if len(sys.argv) != 3:
         print("none")
         return
@@ -23,3 +23,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
